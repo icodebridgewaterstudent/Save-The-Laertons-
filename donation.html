@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dodo.css"></link>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function mOver(obj) {
+            obj.textContent = "Get off  me!"
+        }
+        function mOut(obj){
+            obj.textContent = "esgsugsglgdfoiasgfigagoiao"
+        }
+
+        var count = 1;
+        function addCount() {
+            count = count + 1;
+            document.getElementById("countText").textContent = "USD: " + count;
+        }
+        function minusCount() {
+            count = count - 1;
+            document.getElementById("countText").textContent = "USD: " + count;
+        }
+    </script>
+    <h1 class="center">How much would you like to donate?</h1>
+    <h3  id = countText class="center">USD: 1</h3>
+    <div class="center">
+        <button  onclick="addCount()">+1</button>
+        <button  onclick="minusCount()">-1</button>
+        <button onclick="document.getElementById('secret').textContent = 'Thank You!'">donate</button>
+
+    </div>
+    <p id="secret"></p>
+</body>
+</html>

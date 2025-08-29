@@ -1,0 +1,16 @@
+.center {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.center1 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+#green{
+   background-color: rgb(98, 198, 73);
+}
+
